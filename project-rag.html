@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Personal RAG Assistant – Saphalya Acharya</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <b><a href="index.html" style="text-decoration:none">Saphalya Acharya</a></b>
+    <nav><a href="projects.html">← All projects</a><a href="index.html">Home</a></nav>
+  </header>
+
+  <section style="border-top:0;padding-bottom:32px">
+    <h1 style="max-width:none;font-size:clamp(32px,5vw,52px)">Personal RAG Assistant</h1>
+    <p class="lead">A retrieval-based chatbot that answers questions about me. It searches a dataset of my own question and answer pairs, picks the best match, and replies with that answer.</p>
+    <div class="tags" style="margin-top:16px"><span>RAG</span><span>NLP</span></div>
+    <!-- <p style="margin-top:20px"><a class="more" href="https://github.com/your-username/personal-rag" target="_blank" rel="noopener">View code on GitHub</a></p> -->
+  </section>
+
+  <section id="chat">
+    <h2>Try it live</h2>
+    <p class="note">Ask anything about my education, skills, work experience, projects or how to contact me.</p>
+    <div class="hint" style="margin:0 0 14px">Try:
+      <button type="button" data-q="What are your top technical skills?">What are your top technical skills?</button>
+    </div>
+    <div class="chatbox">
+      <div id="log" role="log" aria-live="polite"></div>
+      <form id="chatForm">
+        <input id="chatQ" aria-label="Your message" placeholder="Type your question" autocomplete="off">
+        <button type="submit">Send</button>
+      </form>
+    </div>
+  </section>
+<!-- 
+  <section>
+    <h2>How it works</h2>
+    <div class="grid">
+      <div class="card"><h3>1. Index the data</h3><p>My Q&A file is split into question and answer pairs. Each pair is cleaned, reduced to word stems and indexed.</p></div>
+      <div class="card"><h3>2. Retrieve</h3><p>Your question is cleaned the same way and scored against every entry with BM25, a ranking method used in search engines.</p></div>
+      <div class="card"><h3>3. Answer</h3><p>The best match becomes the reply. If too few words are recognised, the bot says it doesn’t know instead of guessing.</p></div>
+    </div>
+  </section> -->
+
+  <!-- <section>
+    <h2>Details</h2>
+    <ul class="facts">
+      <li><b>Data:</b> About 40 question and answer pairs written by me</li>
+      <li><b>Retrieval:</b> BM25 with stemming, synonyms and stop-word removal</li>
+      <li><b>Runs on:</b> Entirely in the browser, with no backend</li>
+      <li><b>Next step:</b> Connect an LLM to rewrite the retrieved answers in natural language</li>
+    </ul>
+  </section> -->
+
+  <footer>
+    <a href="https://github.com/your-username">GitHub</a><a href="https://linkedin.com/in/your-username">LinkedIn</a><a href="mailto:programmersaphal@gmail.com">Email</a>
+  </footer>
+</div>
+<script src="chatbot.js"></script>
+</body>
+</html>

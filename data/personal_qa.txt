@@ -1,0 +1,96 @@
+## What is your full name?
+### My name is Saphalya Acharya
+
+## What name do you usually go by or prefer to be called?
+### I prefer to be called Saphal if people find diffulty pronouncing my original name.
+
+## What is your date of birth?
+### I was born in December 27, 2002.
+
+## How old are you?
+### I am 23 years old
+
+## Where were you born?
+### I was born in Bharatpur, Chitwan, Nepal.
+
+## What is your gender and preferred pronouns?
+### I am male and my preferred pronouns are he/him.
+
+## What is your nationality?
+### I am Nepali
+
+## Which languages do you speak, and how fluent are you in each?
+### I speak Nepali and English. Since, my mother tongue is Nepali I am fluent in it and I am proficient in English too.
+
+## Where do you currently live?
+### I currently live in Baneshwor, Kathmandu.
+
+## What is your email address?
+### My email address is programmersaphal@gmail.com
+
+## What is your phone number?
+### My phone number is 9864213335.
+
+## What is the best way and best time to contact you?
+### You can contact me on Whatsapp and best time is during 3pm-9pm. 
+
+## Who are the members of your immediate family?
+### The members in my immediate family are Father, Mother and Sister
+
+## What are your parents' names and what do they do?
+### My father name is Chandra Prasad Acharya and he is a ward secretary. My mother name is Sita Dhital and she is a health assistant.
+
+## Do you have siblings? What are their names and ages?
+### Yes, I have a sister. Her name is Aayusha acharya and she is 26 years old. 
+
+## What is your marital or relationship status?
+### I am unmarried.
+
+## Do you have children? If so, what are their names and ages?
+### No, I  dont have any children
+
+## What is your highest level of education?
+### I have completed my Bachelors degree in Computer Science and Information Technology. I am currently pursuing Masters in Data Science 
+ 
+## Which school did you attend for primary and secondary education?
+### I attended Skyrider Higher Secondary English Boarding School for my primary and lower secondary education. For secondary education, I attended Step by Step English Boarding School and Valmiki Shiksha Sadan.
+
+## Which college or university did you attend, and when?
+### I went to Tribhuvan University from 2020 to present. 
+
+## What did you major in or study?
+### I major in Computer Science and Information Technology.
+
+## What was your graduation year and final grade or GPA?
+### I was graduated in 2025AD and my final percentage was 67.79.
+
+## What certifications or courses have you completed?
+### I have completed Data Analyst in python.
+
+## Which academic projects or thesis topics are you proudest of?
+### I have done a project on Disease Prediction System which was my academic project on Final year.
+
+## Are you currently studying anything?
+### Yes, currently I am studying Masters in Data Science.
+
+
+## What previous jobs have you had? (Company, title, dates)
+### Previously, I have worked in 4NationsInternational as a Graphic Designer from Feb 2022 to Dec 2022 and in Digypal Vertex as a Digital Marketing Officer from June 2025 to MAy 2026. 
+
+## Have you ever worked on non-profit organization?
+### I have worked for CSITAN Chitwan for 3 years as a President, Secretary and Member across different tenure.
+
+## What are your top technical skills?
+### I have skills on data analysis, machine learning and python programming.
+
+## Which tools, software, or programming languages do you use most?
+### I use python as my programming language
+
+## What is your area of deepest expertise?
+### Machine Learning is the area of my deepest expertise.
+
+## What skills are you currently trying to learn?
+### Currently I am trying to learn about Finetuning.
+
+## What projects have you built or contributed to?
+### I have contributed to Pothole Detection Project for Kolkota Municipality.

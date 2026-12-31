@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Fake News Detection – Your Name</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <b><a href="AI Engineer Portfolio.html" style="text-decoration:none">Saphalya Acharya</a></b>
+    <nav><a href="projects.html">← All projects</a><a href="AI Engineer Portfolio.html">Home</a></nav>
+  </header>
+
+  <section style="border-top:0;padding-bottom:32px">
+    <h1 style="max-width:none;font-size:clamp(32px,5vw,52px)">Fake News Detection</h1>
+    <p class="lead">Paste a news article and the model predicts whether it looks fake or real, based on the words and phrases it learned from labelled articles.</p>
+    <div class="tags" style="margin-top:16px"><span>Python</span><span>scikit-learn</span><span>TF-IDF</span><span>NLP</span></div>
+    <p style="margin-top:20px"><a class="more" href="https://github.com/saphalresearchs/Fake-news-Detection/tree/main" target="_blank" rel="noopener">View code on GitHub</a></p>
+  </section>
+
+  <section>
+    <h2>Try it live</h2>
+    <div class="fn">
+      <label for="news" class="note">Paste the article text</label>
+      <textarea id="news" rows="9" placeholder="Paste a news article here…"></textarea>
+      <div class="controls">
+        <button id="detect" disabled>Detect</button>
+        <button id="clear" class="ghost" type="button">Clear</button>
+        <span id="status" class="note" style="margin:0">Loading model…</span>
+      </div>
+      <div id="out" aria-live="polite" hidden>
+        <p id="verdict"></p>
+        <div id="why"></div>
+      </div>
+      <p class="note">This model judges writing patterns learned from its training data. It does not check facts, so treat the result as a guide, not proof.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>How it works</h2>
+    <div class="grid">
+      <div class="card"><h3>1. Turn text into numbers</h3><p>TF-IDF scores each word and phrase by how often it appears in the article and how rare it is across all articles.</p></div>
+      <div class="card"><h3>2. Classify</h3><p>A trained classifier combines those scores into one number. Above zero means real, below zero means fake.</p></div>
+      <div class="card"><h3>3. Run in your browser</h3><p>The trained weights were exported to JSON, so the whole prediction runs on your device and the text you paste is never uploaded.</p></div>
+    </div>
+  </section>
+
+  <!-- <section>
+    <h2>Details</h2>
+    <ul class="facts">
+      <li><b>Dataset:</b> Add the dataset name and size</li>
+      <li><b>Model:</b> Add the classifier (for example Logistic Regression)</li>
+      <li><b>Accuracy:</b> Add your test accuracy, precision and recall</li>
+    </ul>
+  </section> -->
+
+  <footer>
+    <a href="https://github.com/saphalresearchs">GitHub</a><a href="https://www.linkedin.com/in/saphalya-acharya/">LinkedIn</a><a href="mailto:programmersaphal@gmail.com">Email</a>
+  </footer>
+</div>
+<script src="fakenews.js"></script>
+</body>
+</html>

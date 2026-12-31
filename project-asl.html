@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>ASL Detection & Classification – Your Name</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <b><a href="AI Engineer Portfolio.html" style="text-decoration:none">Saphalya Acharya</a></b>
+    <nav><a href="projects.html">← All projects</a><a href="AI Engineer Portfolio.html">Home</a></nav>
+  </header>
+
+  <section style="border-top:0;padding-bottom:32px">
+    <h1 style="max-width:none;font-size:clamp(32px,5vw,52px)">ASL Detection and Classification</h1>
+    <p class="lead">A two-stage computer vision app. A YOLO model finds the hand in a webcam photo, then a custom CNN reads the sign and predicts a digit (0-9) or letter (A-Z).</p>
+    <div class="tags" style="margin-top:16px">
+      <span>Python</span><span>PyTorch</span><span>YOLO (Ultralytics)</span><span>OpenCV</span><span>Streamlit</span>
+    </div>
+    <p style="margin-top:20px">
+      <a class="more" href="https://github.com/WomenInAnimation2026/PythonwithAIMLBatch1/tree/Saphalya/Project 3" target="_blank" rel="noopener">View code on GitHub</a>
+    </p>
+  </section>
+
+  <section>
+  <h2>Try it live</h2>
+  <p class="note">Allow camera access, show a sign, then press <b>Capture and classify</b>, or switch on live mode. Everything runs in your browser.</p>
+  <div class="asl">
+    <div class="stage">
+      <video id="cam" playsinline muted></video>
+      <canvas id="overlay"></canvas>
+    </div>
+    <div class="controls">
+      <button id="start" disabled>Start camera</button>
+      <button id="snap" disabled>Capture and classify</button>
+      <button id="resume" class="ghost" disabled>Back to live view</button>
+      <label><input type="checkbox" id="live" disabled> Live mode</label>
+    </div>
+    <p id="status" class="note">Loading models…</p>
+    <p id="result" aria-live="polite"></p>
+  </div>
+</section>
+
+<!-- <script src="https://cdn.jsdelivr.net/npm/onnxruntime-web@1.17.1/dist/ort.min.js"></script> -->
+ <script src="https://cdn.jsdelivr.net/npm/onnxruntime-web@1.20.1/dist/ort.min.js"></script>
+<script src="asl.js"></script>
+
+  <section>
+    <h2>How it works</h2>
+    <div class="grid">
+      <div class="card"><h3>1. Detect the hand</h3><p>The webcam photo goes to a YOLO model (<code>best.pt</code>). Detections below 50% confidence are ignored, and each remaining box is cropped out of the image.</p></div>
+      <div class="card"><h3>2. Classify the sign</h3><p>Each crop is resized to 224×224 and normalised. A custom CNN with 4 convolution blocks, batch normalisation and global average pooling predicts one of 36 classes.</p></div>
+      <div class="card"><h3>3. Show the result</h3><p>The app draws a box around each hand with the predicted label and confidence, shown next to the original photo.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Details</h2>
+    <ul class="facts">
+      <li><b>Classes:</b> 36 (digits 0-9 and letters A-Z)</li>
+      <li><b>Detector:</b> YOLO, trained for hand detection</li>
+      <li><b>Classifier:</b> Custom CNN, 4 conv blocks (32 → 64 → 128 → 256 filters), dropout 0.5</li>
+      <li><b>Input:</b> Single webcam capture, one or more hands</li>
+      <li><b>Accuracy:</b> Add your test accuracy here</li>
+    </ul>
+  </section>
+
+  <footer>
+    <a href="https://github.com/saphalresearchs">GitHub</a><a href="https://www.linkedin.com/in/saphalya-acharya/">LinkedIn</a><a href="mailto:programmersaphal@gmail.com">Email</a>
+  </footer>
+</div>
+</body>
+</html>
